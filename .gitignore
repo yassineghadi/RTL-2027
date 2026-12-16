@@ -1,0 +1,15 @@
+private/
+*.xlsx
+*.vcd
+*.fst
+*.bit
+*.fs
+*.log
+obj_dir/
+build/
+__pycache__/
+.env
+*.key
+*.pem
+*.zip
+~$*
